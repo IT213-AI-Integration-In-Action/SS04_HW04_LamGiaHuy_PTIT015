@@ -1,0 +1,11 @@
+spring:
+  autoconfigure:
+    exclude: org.springframework.ai.autoconfigure.ollama.OllamaAutoConfiguration
+  ai:
+    openai:
+      base-url: https://openrouter.ai/api/v1
+      api-key: ${OPENAI_API_KEY:demo-key}
+      chat:
+        options:
+          model: inclusionai/ling-3.0-flash:free
+          temperature: 0.5
